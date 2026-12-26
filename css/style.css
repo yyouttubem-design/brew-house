@@ -432,12 +432,31 @@ nav.scrolled {
 
 
 @media (max-width: 768px) {
-    nav {
-    margin-left: 300px;
-    box-sizing: border-box;
-    flex-wrap: wrap;
-   ;
 
+    header {
+        position: fixed;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #514337;
+        height: 30px;
+        z-index: 100000;
+        width: 100vw;
+    }
+
+    nav {
+    
+   
+
+}
+
+
+nav a::after {
+    content: none;
+}
+
+.logo img {
+    display: none;
 }
 
 }
